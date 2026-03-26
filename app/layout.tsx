@@ -7,7 +7,7 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Simone Oliv - Portfolio",
+  title: "Juan Sebastian Gualdron - Portfolio",
   description: "Personal portfolio website",
   generator: "v0.app",
 }
